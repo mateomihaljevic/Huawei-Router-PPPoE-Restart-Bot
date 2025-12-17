@@ -24,7 +24,7 @@ require("dotenv").config();
 
   await page.waitForTimeout(5000);
 
-  console.log("Čekam Restart PPPoE dugme...");
+  console.log("Waiting for PPPoE button...");
   const restartBtn =
     "#wan_setup_InternetGatewayDevice_WANDevice_1_WANConnectionDevice_1_WANPPPConnection_1__reset";
 
@@ -34,7 +34,8 @@ require("dotenv").config();
   await page.click(restartBtn);
 
   // obično ruter prikazuje loader / status
-  console.log("PPPoE restart pokrenut");
+  console.log("PPPoE restart start");
 
   // ne zatvaramo browser
 })();
+
